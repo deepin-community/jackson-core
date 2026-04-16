@@ -1,3 +1,44 @@
+jackson-core (2.14.1-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Markus Koschany and Emmanuel Arias ]
+  * CVE-2025-52999:
+    A limit was added to avoid a StackoverflowError if the parsed JSON is very
+    deeply nested. The StackoverflowError issue happens in jackson-databind but
+    this change in jackson-core stops it from happening unless you increase the
+    StreamReadConstraints.maxNestingDepth() to a high number. (Closes: #1108367).
+  * Declare compliance with Debian Policy 4.7.4.
+
+ -- Markus Koschany <apo@debian.org>  Wed, 15 Apr 2026 13:27:34 +0200
+
+jackson-core (2.14.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release
+    - Refreshed the patches
+  * Standards-Version updated to 4.6.2
+
+ -- Emmanuel Bourg <ebourg@apache.org>  Mon, 19 Dec 2022 19:42:57 +0100
+
+jackson-core (2.14.0-2) unstable; urgency=medium
+
+  * Remove two unsupported plugins from jackson-base pom because this was
+    causing a FTBFS when building other jackson libraries.
+
+ -- Markus Koschany <apo@debian.org>  Sat, 12 Nov 2022 14:11:51 +0100
+
+jackson-core (2.14.0-1) unstable; urgency=medium
+
+  * New upstream version 2.14.0.
+  * Declare compliance with Debian Policy 4.6.1.
+  * Add myself to Uploaders.
+  * Update debian/watch to track current versions.
+  * Update jackson's pom files.
+  * Compile for Java 8.
+
+ -- Markus Koschany <apo@debian.org>  Sat, 12 Nov 2022 00:04:00 +0100
+
 jackson-core (2.13.0-2) unstable; urgency=medium
 
   * Team upload.
