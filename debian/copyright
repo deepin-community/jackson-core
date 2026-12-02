@@ -4,14 +4,15 @@ Source: https://github.com/FasterXML/jackson-core
 Files-Excluded: docs/javadoc/*
 
 Files: *
-Copyright: 2012-2020, FasterXML, LLC, Seattle, USA <info@fasterxml.com>
+Copyright: 2012-2022, FasterXML, LLC, Seattle, USA <info@fasterxml.com>
 License: Apache-2.0
 
 Files: debian/*
 Copyright: 2013, Wolodja Wentland <debian@babilen5.org>
            2014, Timo Aaltonen <tjaalton@debian.org>
            2016, Emmanuel Bourg <ebourg@apache.org>
-	   2019-2020, Mechtilde Stehmann <mechtilde@debian.org>
+           2019-2020, Mechtilde Stehmann <mechtilde@debian.org>
+           2017-2022, Markus Koschany <apo@debian.org>
 License: Apache-2.0
 
 License: Apache-2.0
