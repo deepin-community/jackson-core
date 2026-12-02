@@ -1,2 +1,3 @@
 02-skip-jacoco.patch
 01-no-bundle.patch
+CVE-2025-52999.patch
